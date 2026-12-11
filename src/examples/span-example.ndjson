@@ -1,0 +1,6 @@
+{"seq":"1","monotonic_ns":"1030000000","value":"1000000","kind":"marker","tag":7,"pid":100,"tid":100}
+{"seq":"2","monotonic_ns":"1040000000","value":"2000000","kind":"marker","tag":7,"pid":100,"tid":100}
+{"seq":"3","monotonic_ns":"1050000000","value":"3000000","kind":"marker","tag":7,"pid":100,"tid":100}
+{"seq":"4","monotonic_ns":"1060000000","value":"4000000","kind":"marker","tag":7,"pid":100,"tid":100}
+{"seq":"5","monotonic_ns":"1070000000","value":"5000000","kind":"marker","tag":7,"pid":100,"tid":100}
+{"seq":"6","monotonic_ns":"1080000000","value":"100","kind":"heartbeat","tag":0,"pid":0,"tid":0}

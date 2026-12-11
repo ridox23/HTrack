@@ -1,0 +1,14 @@
+{
+  "name": "hong-demo",
+  "transport": "udp",
+  "ports": [42420],
+  "byte_order": "big",
+  "magic": "48 47",
+  "fields": [
+    {"name": "version", "type": "u8"},
+    {"name": "kind", "type": "u8"},
+    {"name": "sequence", "type": "u32"},
+    {"name": "body_length", "type": "u16"}
+  ],
+  "length_field": "body_length"
+}

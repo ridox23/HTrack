@@ -1,0 +1,24 @@
+# 统一 LF：设备侧脚本一旦带 CRLF 就直接跑不起来（/system/bin/sh）
+* text=auto eol=lf
+
+*.c            text eol=lf
+*.h            text eol=lf
+*.py           text eol=lf
+*.sh           text eol=lf
+*.md           text eol=lf
+*.json         text eol=lf
+*.ndjson       text eol=lf
+*.mk           text eol=lf
+Makefile       text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+SHA256SUMS     text eol=lf
+MANIFEST.sha256 text eol=lf
+Linux-syscall-note.txt text eol=lf
+LICENSE        text eol=lf
+
+# 二进制产物：不要做行尾转换，也不要当文本 diff
+*.ko           binary
+*.so           binary
+prebuilt/android-arm64-v8a/* -text -diff
+prebuilt/kernel-module/Module.symvers -text

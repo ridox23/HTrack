@@ -1,0 +1,28 @@
+{
+  "description": "Example hongfrida rule set. Addresses are module!file-offset pairs resolved against the target's own /proc/PID/maps, so the script survives ASLR.",
+  "hooks": [
+    {
+      "name": "license_check",
+      "module": "libtarget.so",
+      "offset": "0x1234",
+      "action": "log",
+      "dump": { "arg": 0, "len": 32 },
+      "note": "records x0..x7 and hexdumps the buffer passed in x0"
+    },
+    {
+      "name": "is_vip",
+      "module": "libtarget.so",
+      "offset": "0x4f60",
+      "action": "ret",
+      "retval": "0x1",
+      "note": "skips the real function and returns 1 (the original prologue never runs)"
+    },
+    {
+      "name": "open",
+      "module": "libc.so",
+      "offset": "0x4b2c0",
+      "action": "log",
+      "note": "path string is in x0; remember the code lives in the page cache, the file on disk is untouched"
+    }
+  ]
+}

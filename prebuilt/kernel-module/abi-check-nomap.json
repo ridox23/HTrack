@@ -1,0 +1,9 @@
+{
+  "arch": "arm64",
+  "vermagic": "5.10.237-android12-9-hongtrace-thin-ref SMP preempt mod_unload modversions aarch64",
+  "versioned_imports": 73,
+  "missing": [],
+  "crc_mismatch": [],
+  "match": true,
+  "scope": "supplied Module.symvers only"
+}

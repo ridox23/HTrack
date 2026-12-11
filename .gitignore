@@ -1,0 +1,29 @@
+# ---- 构建输出 ----
+/src/out/*
+!/src/out/.gitkeep
+/src/driver/*.o
+/src/driver/*.ko
+/src/driver/*.mod
+/src/driver/*.mod.c
+/src/driver/.*.cmd
+/src/driver/.*.o.d
+/src/driver/.tmp_versions/
+/src/driver/Module.symvers
+/src/driver/modules.order
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- 本地产物 ----
+/scratch/
+/*.ndjson.out
+*.log.tmp
+
+# 注意：prebuilt/ 里的 .ko/.so 是**要提交**的归档产物，不要在这里忽略。
